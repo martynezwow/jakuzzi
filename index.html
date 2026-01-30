@@ -1,0 +1,568 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title"></title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="jakuzzifav.png">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-water"></i>
+                <span class="logo-text" data-i18n="logotxt"></span>
+
+            </a>
+            
+            <div class="header-controls">
+                <!-- Language Toggle -->
+                <div class="language-toggle">
+                    <div class="lang-slider"></div>
+
+                        <button class="lang-btn active" data-lang="hu">HU</button>
+                        <button class="lang-btn" data-lang="de">DE</button>
+                </div>
+
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav">
+            <div class="mobile-nav-content">
+                <a href="#services" class="mobile-nav-link" data-i18n="szolgaltatasok"></a>
+                
+                <a href="#gallery" class="mobile-nav-link" data-i18n="referenciak"></a>
+                
+                <a href="#contact" class="mobile-nav-link" data-i18n="kontakt"></a>
+                
+                <a href="tel:+3612345678" class="mobile-nav-cta">
+                    <i class="fas fa-phone-alt"></i>
+                    <span data-i18n="callNow"></span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <!-- Video Background -->
+        <video muted loop playsinline preload="metadata" class="hero-video" id="heroVideo">
+        <!-- Desktop verzió (nagyobb minőség) -->
+            <source src="hero-video-desktop.mp4" type="video/mp4" media="(min-width: 769px)">
+        
+        <!-- Mobil verzió (optimalizált) -->
+            <source src="hero-video-mobile.mp4" type="video/mp4" media="(max-width: 768px)">
+        
+        <!-- Fallback ha nincs MP4 támogatás -->
+            <source src="hero-video-desktop.webm" type="video/webm">
+        
+        Your browser does not support the video tag.
+        </video>
+        
+        <!-- Video Fallback Image -->
+        <div class="video-fallback"></div>
+        
+        <!-- Video Overlay -->
+        <div class="video-overlay"></div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">
+                <span data-i18n="heroTitle"></span>
+            </h1>
+            <p class="hero-subtitle fade-in">
+                <span data-i18n="heroSubtitle"></span>
+            </p>
+            
+            <div class="hero-cta fade-in">
+                <a href="tel:+3612345678" class="btn btn-primary">
+                    <i class="fas fa-phone-alt"></i>
+                    <span data-i18n="callNow"></span>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-file-alt"></i>
+                    <span data-i18n="freeQuote"></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title fade-in">
+                <span data-i18n="servicesTitle"></span>
+            </h2>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>
+                        <span data-i18n="manufacturing.title"></span>
+                    </h3>
+                    <p>
+                        <span data-i18n="manufacturing.description"></span>
+
+                    </p>
+                    <ul class="service-features" data-i18n-list="manufacturing.features"></ul>
+
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>
+                        <span data-i18n="repair.title"></span>
+                    </h3>
+                    <p>
+                        <span data-i18n="repair.description"></span>
+                    </p>
+                    <ul class="service-features" data-i18n-list="repair.features"></ul>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>
+                        <span data-i18n="sales.title"></span>
+                    </h3>
+                    <p>
+                        <span data-i18n="sales.description"></span>
+                    </p>
+                    <ul class="service-features" data-i18n-list="sales.features"></ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title fade-in">
+                <span data-i18n="galleryTitle"></span>
+            </h2>
+            
+            <div class="gallery-tabs fade-in">
+                <button class="tab-btn active" data-filter="all">
+                    <span data-i18n="all"></span>
+                </button>
+                <button class="tab-btn" data-filter="manufacturing">
+                    <span data-i18n="manufacturingFilter"></span>
+                </button>
+                <button class="tab-btn" data-filter="repair">
+                    <span data-i18n="repairFilter"></span>
+                </button>
+                <button class="tab-btn" data-filter="sales">
+                    <span data-i18n="salesFilter"></span>
+                </button>
+            </div>
+            
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Manufacturing Gallery Items -->
+                <div class="gallery-item fade-in" data-category="manufacturing">
+                    <div class="gallery-content">
+                        <div class="gallery-category">
+                            <span data-i18n="manufacturingFilter"></span>
+                        </div>
+                        <h3>
+                            <span data-lang="hu">Egyedi Thermo Tető</span>
+                            <span data-lang="de">Individuelle Thermo-Abdeckung</span>
+                        </h3>
+                        <p>
+                            <span data-lang="hu">Prémium anyagokkal készült</span>
+                            <span data-lang="de">Mit Premium-Materialien</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in" data-category="manufacturing">
+                    <div class="gallery-content">
+                        <div class="gallery-category">
+                            <span data-i18n="manufacturingFilter"></span>
+                        </div>
+                        <h3>
+                            <span data-lang="hu">Testreszabott Méret</span>
+                            <span data-lang="de">Maßgeschneiderte Größe</span>
+                        </h3>
+                        <p>
+                            <span data-lang="hu">Pontosan illeszkedő tető</span>
+                            <span data-lang="de">Perfekte Passform</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in" data-category="manufacturing">
+                    <div class="gallery-content">
+                        <div class="gallery-category">
+                            <span data-i18n="manufacturingFilter"></span>
+                        </div>
+                        <h3>
+                            <span data-lang="hu">Minőségi Kivitelezés</span>
+                            <span data-lang="de">Qualitätsausführung</span>
+                        </h3>
+                        <p>
+                            <span data-lang="hu">Magas színvonalú gyártás</span>
+                            <span data-lang="de">Hochwertige Verarbeitung</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Repair Gallery Items -->
+                <div class="gallery-item fade-in" data-category="repair">
+                    <div class="gallery-content">
+                        <div class="gallery-category">
+                            <span data-lang="hu">Szerviz</span>
+                            <span data-lang="de">Service</span>
+                        </div>
+                        <h3>
+                            <span data-lang="hu">Szakértői Javítás</span>
+                            <span data-lang="de">Fachgerechte Reparatur</span>
+                        </h3>
+                        <p>
+                            <span data-lang="hu">Hibaelhárítás és javítás</span>
+                            <span data-lang="de">Fehlerbehebung und Reparatur</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in" data-category="repair">
+                    <div class="gallery-content">
+                        <div class="gallery-category">
+                            <span data-lang="hu">Szerviz</span>
+                            <span data-lang="de">Service</span>
+                        </div>
+                        <h3>
+                            <span data-lang="hu">Gyors Szerviz</span>
+                            <span data-lang="de">Schneller Service</span>
+                        </h3>
+                        <p>
+                            <span data-lang="hu">48 órán belüli beavatkozás</span>
+                            <span data-lang="de">48h Reaktionszeit</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in" data-category="repair">
+                    <div class="gallery-content">
+                        <div class="gallery-category">
+                            <span data-lang="hu">Szerviz</span>
+                            <span data-lang="de">Service</span>
+                        </div>
+                        <h3>
+                            <span data-lang="hu">Problémamegoldás</span>
+                            <span data-lang="de">Problemlösung</span>
+                        </h3>
+                        <p>
+                            <span data-lang="hu">Minden típusú hiba</span>
+                            <span data-lang="de">Alle Fehlertypen</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Sales Gallery Items -->
+                <div class="gallery-item fade-in" data-category="sales">
+                    <div class="gallery-content">
+                        <div class="gallery-category">
+                            <span data-lang="hu">Eladás</span>
+                            <span data-lang="de">Verkauf</span>
+                        </div>
+                        <h3>
+                            <span data-lang="hu">Prémium Jakuzzi</span>
+                            <span data-lang="de">Premium Jacuzzi</span>
+                        </h3>
+                        <p>
+                            <span data-lang="hu">Minőségi jakuzzi eladás</span>
+                            <span data-lang="de">Qualitäts-Jacuzzi Verkauf</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in" data-category="sales">
+                    <div class="gallery-content">
+                        <div class="gallery-category">
+                            <span data-lang="hu">Eladás</span>
+                            <span data-lang="de">Verkauf</span>
+                        </div>
+                        <h3>
+                            <span data-lang="hu">Komplett Megoldás</span>
+                            <span data-lang="de">Komplettlösung</span>
+                        </h3>
+                        <p>
+                            <span data-lang="hu">Tetővel együtt</span>
+                            <span data-lang="de">Inklusive Abdeckung</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in" data-category="sales">
+                    <div class="gallery-content">
+                        <div class="gallery-category">
+                            <span data-lang="hu">Eladás</span>
+                            <span data-lang="de">Verkauf</span>
+                        </div>
+                        <h3>
+                            <span data-lang="hu">Szakértői Telepítés</span>
+                            <span data-lang="de">Fachgerechte Montage</span>
+                        </h3>
+                        <p>
+                            <span data-lang="hu">Professzionális telepítés</span>
+                            <span data-lang="de">Professionelle Installation</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title fade-in">
+                <span data-i18n="ctaTitle"></span>
+            </h2>
+            
+            <div class="cta-contact fade-in">
+                <a href="tel:+36304984980" class="cta-phone">
+                    <i class="fas fa-phone-alt"></i> +36 30 498 4980
+                </a>
+            </div>
+            
+            <a href="#contact" class="btn cta-btn fade-in">
+                <i class="fas fa-envelope"></i>
+                <span data-i18n="contactTitle"></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title fade-in">
+                <span data-i18n="contactTitle"></span>
+            </h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 class="fade-in">
+                        <span data-i18n="contactInfo"></span>
+                    </h3>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item fade-in">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>
+                                    <span data-i18n="phone"></span>
+                                </h4>
+                                <a href="tel:+36304984980" class="contact-link">+36 30 498 4980</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item fade-in">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>
+                                    <span data-i18n="email"></span>
+                                </h4>
+                                <a href="mailto:info@jakuzzithermo.hu" class="contact-link">info@jakuzzithermo.hu</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item fade-in">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>
+                                    <span data-i18n="hours"></span>
+                                </h4>
+                                <p>
+                                    <span data-i18n="hoursDetail"></span>
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item fade-in">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>
+                                    <span data-i18n="area"></span>
+                                </h4>
+                                <p>
+                                    <span data-i18n="areaDetail"></span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container fade-in">
+                    <h3>
+                        <span data-i18n="contactFromTitle"></span>
+                    </h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">
+                                <span data-i18n="name"></span>
+                            </label>
+                            <input type="text" id="name" name="name" required 
+                                   placeholder="Kérem adja meg a nevét" 
+                                   data-placeholder-hu="Kérem adja meg a nevét"
+                                   data-placeholder-de="Bitte geben Sie Ihren Namen ein">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">
+                                <span data-i18n="phoneLabel"></span>
+                            </label>
+                            <input type="tel" id="phone" name="phone" required 
+                                   placeholder="+36 20 123 4567"
+                                   data-placeholder-hu="+36 20 123 4567"
+                                   data-placeholder-de="+49 123 456789">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">
+                                <span data-i18n="emailLabel"></span>
+                            </label>
+                            <input type="email" id="email" name="email"
+                                   placeholder="pelda@email.hu"
+                                   data-placeholder-hu="pelda@email.hu"
+                                   data-placeholder-de="beispiel@email.de">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">
+                                <span data-i18n="serviceType"></span>
+                            </label>
+                            <select id="service" name="service">
+                                <option value="" data-lang="hu">Válasszon szolgáltatást</option>
+                                <option value="" data-lang="de">Bitte wählen Sie eine Leistung</option>
+                                <option value="manufacturing" data-lang="hu">Thermo tető gyártás</option>
+                                <option value="manufacturing" data-lang="de">Thermo-Abdeckung Herstellung</option>
+                                <option value="repair" data-lang="hu">Javítás, szerviz</option>
+                                <option value="repair" data-lang="de">Reparatur, Service</option>
+                                <option value="sales" data-lang="hu">Jakuzzi vásárlás</option>
+                                <option value="sales" data-lang="de">Jacuzzi Kauf</option>
+                                <option value="consultation" data-lang="hu">Konzultáció</option>
+                                <option value="consultation" data-lang="de">Beratung</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">
+                                <span data-i18n="message"></span>
+                            </label>
+                            <textarea id="message" name="message" required 
+                                      placeholder="Kérem írja le röviden, miben tudunk segíteni..."
+                                      data-placeholder-hu="Kérem írja le röviden, miben tudunk segíteni..."
+                                      data-placeholder-de="Bitte beschreiben Sie kurz, wie wir Ihnen helfen können..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            <span data-i18n="submit"></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-water"></i>
+                        <span class="footer-logo-text" data-i18n="logotxt"></span>
+                    </a>
+                    <p class="footer-description">
+                        <span data-lang="hu">Prémium jakuzzi thermo tető gyártás, javítás és szerviz. 10+ év tapasztalat, egyedi megoldások, gyors beavatkozás.</span>
+                        <span data-lang="de">Premium Jacuzzi Thermo-Abdeckungen Herstellung, Reparatur und Service. 10+ Jahre Erfahrung, individuelle Lösungen, schnelle Reaktion.</span>
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>
+                        <span data-lang="hu">Gyorslinkek</span>
+                        <span data-lang="de">Schnelllinks</span>
+                    </h4>
+                    <div class="footer-links">
+                        <a href="#services">
+                            <span data-lang="hu">Szolgáltatások</span>
+                            <span data-lang="de">Leistungen</span>
+                        </a>
+                        <a href="#gallery">
+                            <span data-lang="hu">Referenciák</span>
+                            <span data-lang="de">Referenzen</span>
+                        </a>
+                        <a href="#contact">
+                            <span data-lang="hu">Kapcsolat</span>
+                            <span data-lang="de">Kontakt</span>
+                        </a>
+                        <a href="tel:+3612345678">
+                            <span data-lang="hu">Hívás most</span>
+                            <span data-lang="de">Jetzt anrufen</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>
+                        <span data-lang="hu">Elérhetőség</span>
+                        <span data-lang="de">Kontakt</span>
+                    </h4>
+                    <div class="footer-contact">
+                        <a href="tel:+3612345678">+36 1 234 5678</a>
+                        <a href="mailto:info@jakuzzithermo.hu">info@jakuzzithermo.hu</a>
+                        <p>
+                            <span data-lang="hu">H-P: 8:00-18:00</span>
+                            <span data-lang="de">Mo-Fr: 8:00-18:00</span>
+                        </p>
+                        <p>
+                            <span data-lang="hu">Sz: 9:00-14:00</span>
+                            <span data-lang="de">Sa: 9:00-14:00</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> 
+                    <span data-lang="hu">JakuzziThermo. Minden jog fenntartva.</span>
+                    <span data-lang="de">JacuzziThermo. Alle Rechte vorbehalten.</span>
+                </p>
+                <p class="footer-credit">
+                    <span data-lang="hu">Designed with ❤️ for perfect jacuzzi experiences</span>
+                    <span data-lang="de">Gestaltet mit ❤️ für perfekte Jacuzzi-Erlebnisse</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING CALL BUTTON (MOBILE) -->
+    <a href="tel:+3612345678" class="floating-call-btn">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
